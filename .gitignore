@@ -1,0 +1,7 @@
+/build*/
+/.omx/
+/three_bumps.obj
+/three_bumps.csv
+/perf.data*
+
+/benchmark-results/
